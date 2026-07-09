@@ -21,7 +21,8 @@ I'm a self-taught developer who ships complete products — from automation work
 |---|---|---|
 | **[clothing-design-tool](https://github.com/sebastianquinteros08-cmyk/clothing-design-tool)** | Turn a photo of a garment into an editable design: segment → vectorize → edit → **AI component detection (Claude vision + structured output)** → generative render. *(work in progress)* | FastAPI · Konva.js · SAM 2 · Claude · fal.ai |
 | **[gde-converter](https://github.com/sebastianquinteros08-cmyk/gde-converter)** | Converts 1,000+ administrative documents from PDF to editable Word — automating real work at my office, with a full test suite. | Python · pytest |
-| **Nocturna** *(in production · private)* | A SaaS platform I built and run around my published mobile app: B2C site + admin panel, n8n automation, PostgreSQL backend and Claude API — deployed on my own VPS (Docker, TLS). | Next.js · n8n · PostgreSQL · Docker |
+| **[scraper-leads](https://github.com/sebastianquinteros08-cmyk/scraper-leads)** | Lead-gen pipeline: finds local businesses with no/bad websites and drafts personalized cold outreach with the **Claude API** — with a full pytest suite. | Python · Google Places · Sheets · Claude |
+| **[Nocturna](https://appnocturna.com)** *(in production · private repo)* | A SaaS platform I built and run around my published mobile app: B2C site + admin panel, n8n automation, PostgreSQL backend and Claude API — deployed on my own VPS (Docker, TLS). | Next.js · n8n · PostgreSQL · Docker |
 
 ### 🛠️ Tech
 
@@ -45,6 +46,7 @@ I'm a self-taught developer who ships complete products — from automation work
 - 📧 **sebastianquinteros08@gmail.com**
 - 💼 **LinkedIn** — [in/sebastian-quinteros-dev](https://www.linkedin.com/in/sebastian-quinteros-dev)
 - 🎨 Generative-AI portfolio — [myportfolio.com](https://sebastianquinterb750.myportfolio.com/work)
+- 🌙 Nocturna, live in production — [appnocturna.com](https://appnocturna.com)
 - 🌎 Buenos Aires, Argentina · open to remote roles · async-first, strong written & technical English
 
 <sub>🇦🇷 Hablo español · 🇬🇧 I work in English.</sub>
