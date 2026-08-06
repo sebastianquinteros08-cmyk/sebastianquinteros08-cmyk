@@ -19,6 +19,7 @@ I'm a self-taught developer who ships complete products — from automation work
 
 | Project | What it is | Stack |
 |---|---|---|
+| **[n8n-claude-workflows](https://github.com/sebastianquinteros08-cmyk/n8n-claude-workflows)** | Three production-ready n8n workflows built on the **Claude API** — RSS → Notion digests, one blog post repurposed into five channels, and morning calendar briefings. Importable JSON, setup notes, structured-output prompts with defensive parsing so one bad completion can't break a run. | n8n · Claude API · Notion · Google Workspace |
 | **[gde-converter](https://github.com/sebastianquinteros08-cmyk/gde-converter)** | Converts 1,000+ administrative documents from PDF to editable Word — automating real work at my office, with a full test suite. | Python · pytest |
 | **[scraper-leads](https://github.com/sebastianquinteros08-cmyk/scraper-leads)** | Lead-gen pipeline: finds local businesses with no/bad websites and drafts personalized cold outreach with the **Claude API** — with a full pytest suite. | Python · Google Places · Sheets · Claude |
 | **[clothing-design-tool](https://github.com/sebastianquinteros08-cmyk/clothing-design-tool)** | Turn a photo of a garment into an editable design: segment → vectorize → edit → **AI component detection (Claude vision + structured output)** → generative render. *(work in progress)* | FastAPI · Konva.js · SAM 2 · Claude · fal.ai |
